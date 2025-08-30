@@ -14,7 +14,7 @@ namespace demo
     {
         public static void Main(string[] args)
         {
-           // CreateHostBuilder(args).Build().Run();
+            // CreateHostBuilder(args).Build().Run();
             var builder = WebApplication.CreateBuilder();
             #region  ConfigureServices => builder.Services
             // builder.Services.Add<>();
